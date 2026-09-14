@@ -5,7 +5,7 @@ Monte Carlo simulation platform for modeling uncertainty and probabilistic outco
 Main methods: Bayesian inference, MCMC sampling, and hypothesis testing, with 3D model visualization built with physics-based entropy. 
 
 24 Research Papers cited across physics, mathematics, statistics, game theory, weather forecasting, chemistry & other probability modeling fields. 
-14 total models built from past research applied to financial mathematics
+14 main engines/models derived and adjusted from past research applied to financial mathematics, with 30+ total methods and processes. 
 
 ## Structure
 
